@@ -7,10 +7,3 @@
 '''
 or Between 3 quote
 '''
-
-course_title = "Python Programming"
-assignment_number = 1
-
-print("Course:", course_title)
-print("Assignment:", assignment_number)
-
